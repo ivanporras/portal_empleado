@@ -1,0 +1,39 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+SendMailApsi2
+</name>
+</assembly>
+<members>
+<member name="T:SendMailApsi2.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:SendMailApsi2.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:SendMailApsi2.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="M:SendMailApsi2.Utilerias.EncryptedPassword(System.String)">
+ <summary>
+     Returns an array of HashTable objects with the records found.
+ </summary>
+ <param name="UserPassword" type="String">
+     <para>
+         
+     </para>
+ </param>
+ <returns>
+     A System.Array value.
+ </returns>
+</member>
+</members>
+</doc>
